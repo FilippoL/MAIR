@@ -4,7 +4,7 @@ Coursework for the Methods in AI Research course (2019): dialog act classificati
 
 ## Status
 
-Group coursework, not maintained. The dialog system handles only part of the conversation; several states are empty.
+Old group coursework, not maintained. The dialog system handles only part of the conversation; several states are empty.
 
 ## Stack
 
